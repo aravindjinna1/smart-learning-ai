@@ -14,6 +14,7 @@ const NAV_LINKS = [
   { label: "Ask AI", href: "/Ask-ai" },
   { label: "Resume", href: "/resume" },
   { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const Navbar = () => {
@@ -21,12 +22,12 @@ const Navbar = () => {
 
   return (
     <header className="w-full border-b border-white/[0.07] bg-[#090721]/85 backdrop-blur-md relative z-50">
-      <div className="max-w-7xl mx-auto flex items-center justify-between gap-6 px-5 md:px-8 py-4">
+      <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 px-5 md:px-8 py-4">
         {/* Zone 1: Brand Logo */}
         <BrandLogo href="/" />
 
         {/* Zone 2: Single-line Navigation Links */}
-        <nav className="hidden lg:flex items-center gap-5 xl:gap-6 text-[13px] font-semibold text-slate-300">
+        <nav className="hidden lg:flex items-center gap-4 xl:gap-5 text-[13px] font-semibold text-slate-300">
           {NAV_LINKS.map((item) => (
             <Link
               key={item.href}

@@ -188,12 +188,20 @@ export default function AboutPage() {
                 Start free or unlock unlimited live AI voice mock interviews and ATS resume rewrites with Pro Monthly (₹499) or Quarterly (₹1,299).
               </p>
             </div>
-            <Link
-              href="/#pricing"
-              className="text-xs font-bold text-white hover:text-cyan-300 transition-colors"
-            >
-              Compare Pricing Plans →
-            </Link>
+            <div className="flex flex-wrap items-center gap-4">
+              <Link
+                href="/#pricing"
+                className="text-xs font-bold text-white hover:text-cyan-300 transition-colors"
+              >
+                Compare Pricing Plans →
+              </Link>
+              <Link
+                href="/contact"
+                className="text-xs font-bold text-cyan-300 hover:text-cyan-200 transition-colors"
+              >
+                Contact Support →
+              </Link>
+            </div>
           </div>
         </div>
       </section>

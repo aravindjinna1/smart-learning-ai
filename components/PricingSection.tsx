@@ -4,6 +4,7 @@ import { useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { Check, X, ArrowRight, Video, FileCheck2, Brain, ShieldCheck } from "lucide-react";
 import SocialLinks from "./SocialLinks";
+import { BUSINESS_INFO } from "@/app/lib/businessInfo";
 
 export interface PricingPlan {
   id: "starter" | "pro-monthly" | "pro-quarterly";
@@ -287,6 +288,37 @@ export default function PricingSection() {
           </div>
           <SocialLinks showLabels />
         </div>
+
+        {/* Merchant Billing & Trust Assurance Strip */}
+        <div className="mt-6 rounded-xl border border-white/10 bg-white/[0.025] px-5 py-4 flex flex-col md:flex-row md:items-center justify-between gap-3 text-xs text-slate-400">
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+            <span className="font-semibold text-slate-200">{BUSINESS_INFO.legalName}</span>
+            <span aria-hidden="true">·</span>
+            <span>{BUSINESS_INFO.location}</span>
+            <span aria-hidden="true">·</span>
+            <a href={BUSINESS_INFO.phoneHref} className="font-mono text-slate-300 hover:text-cyan-300 tabular-nums">
+              {BUSINESS_INFO.phoneDisplay}
+            </a>
+            <span aria-hidden="true">·</span>
+            <a href={BUSINESS_INFO.emailHref} className="text-indigo-300 hover:text-indigo-200">
+              {BUSINESS_INFO.email}
+            </a>
+          </div>
+          <div className="flex flex-wrap items-center gap-4 shrink-0">
+            <Link href="/contact" className="text-slate-300 hover:text-white transition-colors">
+              Contact Us
+            </Link>
+            <Link href="/privacy-policy" className="text-slate-300 hover:text-white transition-colors">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="text-slate-300 hover:text-white transition-colors">
+              Terms
+            </Link>
+            <Link href="/refund-policy" className="text-slate-300 hover:text-white transition-colors">
+              Refund Policy
+            </Link>
+          </div>
+        </div>
       </div>
 
       {/* More Details About Plan Popup Modal */}
@@ -412,6 +444,26 @@ export default function PricingSection() {
               >
                 Close
               </button>
+            </div>
+
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
+              <span>
+                Billed by {BUSINESS_INFO.legalName} · Support: {BUSINESS_INFO.phoneDisplay} ({BUSINESS_INFO.email})
+              </span>
+              <div className="flex items-center gap-3">
+                <Link href="/refund-policy" onClick={closeModal} className="hover:text-cyan-300">
+                  Refund Policy
+                </Link>
+                <Link href="/terms" onClick={closeModal} className="hover:text-cyan-300">
+                  Terms
+                </Link>
+                <Link href="/privacy-policy" onClick={closeModal} className="hover:text-cyan-300">
+                  Privacy
+                </Link>
+                <Link href="/contact" onClick={closeModal} className="hover:text-cyan-300">
+                  Contact
+                </Link>
+              </div>
             </div>
           </div>
         </div>
