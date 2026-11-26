@@ -1,0 +1,11 @@
+{
+  "name": "Learnexa — Smart Learning AI",
+  "description": "AI-powered learning platform with curated courses, career guidance, live mock interviews, and resume analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
