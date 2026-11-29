@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import CustomCursor from "@/components/CustomCursor";
 
 const geistSans = Geist({
@@ -15,8 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Learnexa — Smart Learning AI",
-  description: "AI-powered learning platform with curated courses, career guidance, and resume analysis.",
+  title: "Learnexa AI — Smart Learning & Placement Preparation",
+  description:
+    "AI-powered placement preparation platform with live AI mock interviews, curated courses, career roadmaps, and ATS resume analysis.",
 };
 
 export default function RootLayout({
@@ -25,20 +27,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" >
-      <body 
-        className={`${geistSans.variable}  ${geistMono.variable} antialiased`}
+    <html lang="en">
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <CustomCursor />
 
-        
-
-        <div className="overflow-hidden  ">
-         <Navbar />
-        {children}
-
+        <div className="min-h-screen flex flex-col overflow-x-hidden bg-[#090721]">
+          <Navbar />
+          <div className="flex-1">{children}</div>
+          <Footer />
         </div>
-       
       </body>
     </html>
   );

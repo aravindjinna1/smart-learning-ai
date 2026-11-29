@@ -13,8 +13,9 @@ const NAV_LINKS = [
   { label: "Roadmaps", href: "/roadmaps" },
   { label: "Ask AI", href: "/Ask-ai" },
   { label: "Resume", href: "/resume" },
-  { label: "About", href: "/about" },
-  { label: "Contact", href: "/contact" },
+  { label: "Pricing", href: "/pricing" },
+  { label: "About Us", href: "/about" },
+  { label: "Contact Us", href: "/contact" },
 ];
 
 const Navbar = () => {

@@ -276,8 +276,63 @@ export default function PricingSection() {
           })}
         </div>
 
+        {/* How Customers Access Paid Features After Payment */}
+        <div className="mt-12 rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-white/10">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-cyan-400 mb-1">
+                Instant Digital Delivery
+              </p>
+              <h3 className="text-xl font-bold text-white">
+                How You Access Paid Features After Payment
+              </h3>
+            </div>
+            <Link
+              href="/pricing"
+              className="text-xs font-semibold text-indigo-300 hover:text-indigo-200 transition-colors whitespace-nowrap shrink-0"
+            >
+              Open Full Pricing Page →
+            </Link>
+          </div>
+
+          <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div className="space-y-1.5">
+              <p className="text-xs font-mono font-bold text-indigo-400">STEP 01</p>
+              <h4 className="text-sm font-bold text-white">Complete Checkout</h4>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                Select Pro Monthly (₹499/mo) or Pro Quarterly (₹1,299/3 mo) and pay securely via UPI, card, or net banking.
+              </p>
+            </div>
+            <div className="space-y-1.5">
+              <p className="text-xs font-mono font-bold text-cyan-400">STEP 02</p>
+              <h4 className="text-sm font-bold text-white">Immediate Account Activation</h4>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                Your digital Learnexa AI membership activates automatically upon payment verification—no physical shipping required.
+              </p>
+            </div>
+            <div className="space-y-1.5">
+              <p className="text-xs font-mono font-bold text-fuchsia-400">STEP 03</p>
+              <h4 className="text-sm font-bold text-white">Sign In &amp; Launch Tools</h4>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                Sign in with your registered email to immediately unlock unlimited AI Mock Interviews, ATS Resume reviews, and Prep Hub modules.
+              </p>
+            </div>
+            <div className="space-y-1.5">
+              <p className="text-xs font-mono font-bold text-emerald-400">STEP 04</p>
+              <h4 className="text-sm font-bold text-white">24-Hour Billing Support</h4>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                Need activation help or a refund? Contact{" "}
+                <a href={BUSINESS_INFO.emailHref} className="text-indigo-300 hover:underline">
+                  {BUSINESS_INFO.email}
+                </a>{" "}
+                or call {BUSINESS_INFO.phoneDisplay}.
+              </p>
+            </div>
+          </div>
+        </div>
+
         {/* Social Links Directly Below Pricing Cards */}
-        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-5">
+        <div className="mt-10 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-5">
           <div className="text-center sm:text-left">
             <p className="text-sm font-semibold text-slate-200">
               Join our student &amp; job-seeker community
@@ -305,6 +360,9 @@ export default function PricingSection() {
             </a>
           </div>
           <div className="flex flex-wrap items-center gap-4 shrink-0">
+            <Link href="/about" className="text-slate-300 hover:text-white transition-colors">
+              About Us
+            </Link>
             <Link href="/contact" className="text-slate-300 hover:text-white transition-colors">
               Contact Us
             </Link>
@@ -312,10 +370,10 @@ export default function PricingSection() {
               Privacy Policy
             </Link>
             <Link href="/terms" className="text-slate-300 hover:text-white transition-colors">
-              Terms
+              Terms &amp; Conditions
             </Link>
             <Link href="/refund-policy" className="text-slate-300 hover:text-white transition-colors">
-              Refund Policy
+              Refund &amp; Cancellation Policy
             </Link>
           </div>
         </div>

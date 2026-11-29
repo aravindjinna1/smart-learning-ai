@@ -3,7 +3,6 @@ import Image from "next/image";
 import HeroImg from "../assets/finall.png";
 import CircleLogos from "./circleLogos";
 import Working from "./Working";
-import Footer from "./Footer";
 import Fsection from "./futures/FutureSection";
 import PricingSection from "./PricingSection";
 import StatsSection from "./stats";
@@ -442,7 +441,6 @@ export default function Home() {
             <Working />
             <Fsection />
             <PricingSection />
-            <Footer />
           </div>
         </div>
       </main>
